@@ -1,11 +1,12 @@
 // Service Worker: macht die App installierbar und offline nutzbar.
-const CACHE = 'spiritual-light-v19';
+const CACHE = 'spiritual-light-v20';
 const SHELL = [
   './',
   'index.html',
   'styles.css',
   'app.js',
   'content.js',
+  'advent.js',
   'manifest.webmanifest',
   'icons/icon.svg',
   'icons/icon-192.png',
