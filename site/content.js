@@ -317,6 +317,8 @@ export const ADVENT = [
     quote: { text: 'Von guten Mächten wunderbar geborgen, erwarten wir getrost, was kommen mag.', author: 'Dietrich Bonhoeffer' } },
 ];
 
+const NUMBERS = ['Null', 'Ein', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs', 'Sieben', 'Acht', 'Neun', 'Zehn', 'Elf', 'Zwölf', 'Dreizehn', 'Vierzehn', 'Fünfzehn', 'Sechzehn', 'Siebzehn', 'Achtzehn', 'Neunzehn', 'Zwanzig', 'Einundzwanzig', 'Zweiundzwanzig'];
+
 // Das 24. Fenster: die Heilige Nacht – ein Sternenhimmel aus allen geöffneten Fenstern und ein Lichtbrief.
 export const CHRISTMAS = {
   topic: 'Heilige Nacht',
@@ -324,13 +326,19 @@ export const CHRISTMAS = {
   intro: 'Auf deinem Weg durch den Advent ist jedes geöffnete Fenster zu einem Stern an deinem Himmel geworden. Heute Nacht sammeln sie sich.',
   button: 'Die Sterne versammeln',
   greeting: 'Liebe Annett,',
-  letter: [
-    'dreiundzwanzig Tage bist du dem Licht entgegengegangen. Heute Nacht sammelt es sich – nicht irgendwo da draußen, sondern in dir.',
-    'Das ist das alte Geheimnis dieser Nacht: Das Göttliche kommt nicht im Palast zur Welt, sondern im Stall. Nicht im Perfekten, sondern im Einfachen, im Unfertigen, im Dunkeln – genau dort, wo man es am wenigsten erwartet.',
-    'Was auch immer dieses Jahr dir gebracht hat, es war Teil deines Weges hierher. Heute musst du nichts leisten und nichts beweisen. Du darfst einfach da sein – staunend, verletzlich, geliebt.',
-    'Möge das Licht dieser Nacht in dir wohnen bleiben, wenn die Kerzen längst gelöscht sind.',
+  // Der Brief greift auf, was Annett im Advent erlebt hat: opened = Zahl der geöffneten Fenster (0–23).
+  letter: (opened) => [
+    'vor sechs Wochen, an deinem Geburtstag, hast du hier eine kleine Kerze angezündet und dir etwas gewünscht. Seitdem ist es draußen Tag für Tag dunkler geworden – und du bist trotzdem jeden Morgen ein Stück weiter dem Licht entgegengegangen.',
+    opened === 23
+      ? 'Du hast kein einziges Fenster ausgelassen. Dreiundzwanzig Sterne leuchten jetzt an deinem Himmel, und jeder davon ist ein Augenblick, den du dir selbst geschenkt hast: eine Kerze, ein Atemzug, ein guter Gedanke.'
+      : opened > 0
+        ? `${opened === 1 ? 'Ein Fenster hast du geöffnet, ein Stern leuchtet' : `${NUMBERS[opened]} Fenster hast du geöffnet, ${NUMBERS[opened].toLowerCase()} Sterne leuchten`} jetzt hell an deinem Himmel – und die übrigen leuchten trotzdem mit. Denn das Licht zählt nicht nach. Es wartet einfach, bis du da bist.`
+        : 'Vielleicht war der Advent zu voll, um innezuhalten. Das macht nichts. Das Licht zählt nicht nach – es wartet einfach, bis du da bist. Und jetzt bist du da.',
+    'Du bist im November geboren, in der Zeit, in der die Natur loslässt. Als Skorpion-Seele kennst du die Tiefe und weißt, dass Wandlung im Verborgenen beginnt. Vielleicht verstehst du deshalb so gut, was diese Nacht erzählt: Das Licht kommt nicht im Palast zur Welt, sondern im Stall. Nicht im Perfekten, sondern im Einfachen, im Unfertigen, im Dunkeln.',
+    'Wenn heute Abend die Kerzen in den Fenstern brennen – in Jena oder wo immer du gerade bist –, dann musst du nichts leisten und nichts beweisen. Du darfst einfach da sein: staunend, verletzlich, geliebt. Genau so, wie du bist.',
+    'Ich wünsche dir, dass das Licht dieser Nacht in dir wohnen bleibt – an jedem Morgen, an dem du diese App öffnest, und an allen anderen auch. Und dass dein Geburtstagswunsch schon auf dem Weg zu dir ist.',
   ],
-  sign: 'Gesegnete Weihnacht ✦',
+  sign: 'Gesegnete Weihnacht und von Herzen\nClu ✦',
   quote: { text: 'Wird Christus tausendmal zu Bethlehem geboren und nicht in dir: du bleibst noch ewiglich verloren.', author: 'Angelus Silesius' },
 };
 

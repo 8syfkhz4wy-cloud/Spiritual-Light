@@ -260,16 +260,13 @@ function christmasPanel(opened, state, persist, eve) {
 
   const letter = h('div', { class: 'xmas-letter' },
     h('p', { class: 'xmas-greet' }, CHRISTMAS.greeting),
-    CHRISTMAS.letter.map((p) => h('p', {}, p)),
+    CHRISTMAS.letter(count).map((p) => h('p', {}, p)),
     h('p', { class: 'xmas-sign' }, CHRISTMAS.sign),
     h('blockquote', { class: 'window-quote' }, h('p', {}, `„${CHRISTMAS.quote.text}“`), h('cite', {}, `— ${CHRISTMAS.quote.author}`)),
     eve && h('p', { class: 'xmas-next' }, 'Und heute Nacht beginnt etwas Neues: die erste Rauhnacht. Dein Ritual der dreizehn Wünsche wartet gleich hier unten.'));
   letter.hidden = !state.star;
 
-  const missing = 23 - count;
-  const intro = h('p', { class: 'xmas-intro' }, CHRISTMAS.intro + ' ' + (missing === 0
-    ? 'Alle dreiundzwanzig leuchten hell.'
-    : `${count} von 23 leuchten hell – und auch die anderen sind da. Das Licht rechnet nicht nach.`));
+  const intro = h('p', { class: 'xmas-intro' }, CHRISTMAS.intro); // die Zahl der Sterne greift der Brief auf
 
   const button = h('button', { class: 'wish-btn xmas-btn', type: 'button', onclick: () => {
     button.disabled = true;
