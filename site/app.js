@@ -1,4 +1,5 @@
 import { QUOTES, TIPS, DISHES, BIRTHDAY } from './content.js';
+import { renderAdvent, renderRauh, seasonLabel } from './advent.js';
 
 const NAME = 'Annett';
 // Heimatort: gilt, solange kein Standort freigegeben ist
@@ -94,8 +95,9 @@ function renderHeader() {
   const hour = now.getHours();
   const hello = hour < 5 ? 'Gute Nacht' : hour < 11 ? 'Guten Morgen' : hour < 18 ? 'Schönen Tag' : 'Guten Abend';
   const date = now.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });
-  $('#greeting').textContent = isBirthday(now) ? `Alles Liebe, ${NAME}` : `${hello}, ${NAME}`;
-  $('#today-date').textContent = isBirthday(now) ? `${date} · Dein Geburtstag` : date;
+  const season = seasonLabel(now); // Advent, Heiligabend, Weihnachten
+  $('#greeting').textContent = isBirthday(now) ? `Alles Liebe, ${NAME}` : `${season?.hello || hello}, ${NAME}`;
+  $('#today-date').textContent = isBirthday(now) ? `${date} · Dein Geburtstag` : season ? `${date} · ${season.date}` : date;
 }
 
 // ---------- Geburtstag ----------
@@ -1072,6 +1074,8 @@ function start() {
   renderedDay = dayKey();
   renderHeader();
   renderBirthday();
+  renderAdvent();
+  renderRauh();
   renderQuote();
   renderTip();
   renderDish();

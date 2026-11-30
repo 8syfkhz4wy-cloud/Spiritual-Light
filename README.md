@@ -24,6 +24,16 @@ Ganz unten auf der Startseite lässt sich die Farbwelt wählen: **Automatisch** 
 
 Am **13. November** feiert die App jedes Jahr Annetts Geburtstag: eigene Begrüßung, Geburtstagskarte mit Segenswunsch und Wunschkerze zum Antippen, schwebende Blüten, ein Geburtstagsspruch, ein Geburtstagsritual als Tipp und ein Geburtstagskuchen als Gericht des Tages. Texte und Datum stehen unter `BIRTHDAY` in `site/content.js`.
 
+## Advent, Heilige Nacht und Rauhnächte
+
+Vom **1. bis 24. Dezember** steht auf der Startseite jedes Jahr ein **Adventskalender** mit 24 Fenstern (bunt verteilt wie bei einem echten Kalender) und einem Adventskranz, dessen Kerzen an den Adventssonntagen nacheinander brennen. Jedes Fenster hat ein Thema, einen kurzen Text, einen Impuls für den Tag und einen Spruch; besondere Tage wie Barbaratag, Nikolaus, Luciatag und Wintersonnenwende haben eigene Fenster. Verpasste Fenster lassen sich nachholen, künftige bleiben zu.
+
+Am **24. Dezember** öffnet sich das große Fenster **„Der Stern in dir“**: Jedes geöffnete Fenster ist ein Stern an einem Nachthimmel. Auf Knopfdruck versammeln sich alle Sterne zum Stern von Bethlehem über dem Stall, es schneit, und ein Weihnachtsbrief an Annett erscheint.
+
+Ab Heiligabend begleitet die App die **zwölf Rauhnächte** (24. Dezember bis 4. Januar) mit dem Ritual der **13 Wünsche**: Annett schreibt dreizehn Wünsche auf und versiegelt sie. In jeder Rauhnacht übergibt sie einen davon ungelesen (die App wählt ihn zufällig und lässt ihn verbrennen); jede Nacht steht für einen Monat des neuen Jahres. Verpasste Nächte lassen sich nachholen. Am 5. und 6. Januar öffnet sie den dreizehnten Wunsch – den, den sie sich selbst erfüllt. Die Wünsche bleiben nur auf dem Handy.
+
+Texte stehen unter `ADVENT`, `CHRISTMAS` und `RAUHNAECHTE` in `site/content.js`, die Logik in `site/advent.js`.
+
 ## Standort
 
 Beim ersten Öffnen fragt die App nach dem Standort. Wird er erlaubt, gelten Wetter und Biowetter für den Ort, an dem das Handy gerade ist (auf etwa 1 km gerundet; der Ortsname kommt von BigDataCloud). Ohne Freigabe gilt Jena. Die News-Rubrik „Jena & Thüringen“ bleibt immer regional. Die Freigabe lässt sich in den Handy-Einstellungen unter Apps bzw. Website-Einstellungen ändern.
