@@ -148,7 +148,12 @@ export function renderAdvent() {
   const year = now.getFullYear();
   const date = now.getDate();
   const today = Math.min(date, 24); // am 25./26. sind alle Fenster offen
-  const state = load(adventKey(year), { days: [], star: false });
+  const raw = load(adventKey(year), null);
+  // gespeicherten Stand prüfen – beschädigte Daten führen einfach zu einem frischen Kalender
+  const state = {
+    days: Array.isArray(raw?.days) ? raw.days.filter((n) => Number.isInteger(n) && n >= 1 && n <= 24) : [],
+    star: raw?.star === true,
+  };
   const opened = new Set(state.days);
   const persist = () => save(adventKey(year), { ...state, days: [...opened] });
   const { lit } = adventInfo(now);
@@ -316,7 +321,13 @@ export function renderRauh() {
 
   const { n, year } = night;
   const key = rauhKey(year);
-  const state = load(key, { wishes: null, burned: [], revealed: false });
+  const raw = load(key, null);
+  const valid = Array.isArray(raw?.wishes) && raw.wishes.length === 13 && raw.wishes.every((w) => typeof w === 'string');
+  const state = {
+    wishes: valid ? raw.wishes : null,
+    burned: valid && Array.isArray(raw.burned) ? [...new Set(raw.burned.filter((i) => Number.isInteger(i) && i >= 0 && i < 13))].slice(0, 12) : [],
+    revealed: valid && raw.revealed === true,
+  };
   const final = n > 12;
   const info = RAUHNAECHTE.nights[Math.min(n, 12) - 1];
   const rerender = () => renderRauh();
@@ -335,7 +346,8 @@ export function renderRauh() {
     }
     // Entwurf sichern: Die App kann jederzeit geschlossen oder nach einem Update neu geladen werden
     const draftKey = `${key}-entwurf`;
-    const draft = load(draftKey, []);
+    const saved = load(draftKey, []);
+    const draft = Array.isArray(saved) ? saved : [];
     const inputs = Array.from({ length: 13 }, (_, i) =>
       h('label', { class: 'wish-field' }, h('span', { 'aria-hidden': 'true' }, i + 1),
         h('input', { type: 'text', maxlength: '160', autocomplete: 'off', enterkeyhint: i < 12 ? 'next' : 'done', 'aria-label': `Wunsch ${i + 1}`,
