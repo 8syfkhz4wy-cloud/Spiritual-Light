@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy-1.outputs.page_url || steps.deploy-2.outputs.page_url || steps.deploy-3.outputs.page_url || steps.deploy-4.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,8 +45,43 @@ jobs:
           # wird die App trotzdem mit den frischen Daten veröffentlicht.
           git diff --cached --quiet || (git commit -m "Tägliche Aktualisierung: News und Bücher" && (git push || echo "::warning::Stand konnte nicht gespeichert werden"))
       - uses: actions/configure-pages@v5
+      # Eigener Paketname je Versuch: So scheitert auch ein manueller Neustart des Laufs
+      # nicht an „Multiple artifacts named github-pages“.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - id: deployment
+          name: github-pages-${{ github.run_attempt }}
+      # GitHub findet das gerade hochgeladene Paket manchmal erst nach einer Weile
+      # („Fetching artifact metadata failed“, „Deployment failed, try again later“).
+      # Dann warten und bis zu dreimal neu versuchen (nach 30 s, 90 s und 4 min).
+      - id: deploy-1
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Warten vor dem zweiten Versuch
+        if: steps.deploy-1.outcome == 'failure'
+        run: sleep 30
+      - id: deploy-2
+        if: steps.deploy-1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Warten vor dem dritten Versuch
+        if: steps.deploy-1.outcome == 'failure' && steps.deploy-2.outcome == 'failure'
+        run: sleep 90
+      - id: deploy-3
+        if: steps.deploy-1.outcome == 'failure' && steps.deploy-2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Warten vor dem letzten Versuch
+        if: steps.deploy-1.outcome == 'failure' && steps.deploy-2.outcome == 'failure' && steps.deploy-3.outcome == 'failure'
+        run: sleep 240
+      - id: deploy-4
+        if: steps.deploy-1.outcome == 'failure' && steps.deploy-2.outcome == 'failure' && steps.deploy-3.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
