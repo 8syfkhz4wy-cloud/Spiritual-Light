@@ -35,6 +35,8 @@ function save(key, value) {
 // ---------- Kalender ----------
 
 export const isAdvent = (d = new Date()) => d.getMonth() === 11 && d.getDate() <= 24;
+// Über die Weihnachtstage bleibt der Kalender stehen, damit Fenster und Weihnachtsbrief nachzulesen sind
+const showCalendar = (d = new Date()) => d.getMonth() === 11 && d.getDate() <= 26;
 export const isChristmasEve = (d = new Date()) => d.getMonth() === 11 && d.getDate() === 24;
 
 /** Die vier Adventssonntage: Der 4. Advent ist der letzte Sonntag vor dem 25. Dezember. */
@@ -138,13 +140,14 @@ const adventKey = (year) => `spiritual-light:advent-${year}`;
 export function renderAdvent() {
   const box = $('#advent');
   const now = new Date();
-  const on = isAdvent(now);
+  const on = showCalendar(now);
   box.hidden = !on;
   document.body.classList.toggle('is-christmas', isChristmasEve(now));
   if (!on) return box.replaceChildren();
 
   const year = now.getFullYear();
-  const today = now.getDate();
+  const date = now.getDate();
+  const today = Math.min(date, 24); // am 25./26. sind alle Fenster offen
   const state = load(adventKey(year), { days: [], star: false });
   const opened = new Set(state.days);
   const persist = () => save(adventKey(year), { ...state, days: [...opened] });
@@ -155,7 +158,7 @@ export function renderAdvent() {
 
   function select(n) {
     for (const [d, el] of doors) el.classList.toggle('is-selected', d === n);
-    panel.replaceChildren(n === 24 ? christmasPanel(opened, state, persist) : windowPanel(ADVENT[n - 1]));
+    panel.replaceChildren(n === 24 ? christmasPanel(opened, state, persist, date === 24) : windowPanel(ADVENT[n - 1]));
   }
 
   function hint(text) {
@@ -166,7 +169,7 @@ export function renderAdvent() {
   for (const n of DOOR_ORDER) {
     const btn = h('button', {
       type: 'button',
-      class: `door t${n % 4}${n === 24 ? ' is-big' : ''}${n === today ? ' is-today' : ''}${n > today ? ' is-locked' : ''}${opened.has(n) && n <= today ? ' is-open' : ''}`,
+      class: `door t${n % 4}${n === 24 ? ' is-big' : ''}${n === date ? ' is-today' : ''}${n > today ? ' is-locked' : ''}${opened.has(n) && n <= today ? ' is-open' : ''}`,
       'aria-label': n > today ? `Fenster ${n}, öffnet sich am ${n}. Dezember` : `Fenster ${n}${opened.has(n) ? ', geöffnet' : ''}`,
     },
       h('span', { class: 'door-back', html: n === 24 ? svg(BETHLEHEM, '0 0 100 120') : svg(ICONS[ADVENT[n - 1].icon]) }),
@@ -204,7 +207,7 @@ export function renderAdvent() {
     h('div', { class: 'advent-head' },
       h('div', {},
         h('span', { class: 'eyebrow' }, 'Adventskalender'),
-        h('h2', { class: 'advent-title' }, today === 24 ? 'Heilige Nacht' : 'Dein Weg zum Licht'),
+        h('h2', { class: 'advent-title' }, date > 24 ? 'Frohe Weihnachten' : today === 24 ? 'Heilige Nacht' : 'Dein Weg zum Licht'),
         counter),
       h('span', { class: `wreath-wrap${lit ? ' is-lit' : ''}`, title: lit ? `${lit}. Advent` : 'Adventskranz', html: wreathSvg(lit) })),
     h('div', { class: 'doors' }, [...doors.values()]),
@@ -212,8 +215,9 @@ export function renderAdvent() {
   );
 
   if (opened.has(today)) select(today);
+  else if (date > 24) hint('Alle Fenster stehen dir offen – auch das große mit dem Stern. Lies in Ruhe nach, was dich berührt hat.');
   else hint(today === 24 ? 'Das letzte, große Fenster wartet auf dich. Nimm dir einen ruhigen Moment, bevor du es öffnest.' : `Dein ${today}. Fenster wartet auf dich – tipp es an.`);
-  if (today === 24) launchSnow(36);
+  if (date === 24) launchSnow(36);
 }
 
 function windowPanel(w) {
@@ -232,7 +236,7 @@ function starPos(n) {
   return { x: 6 + r(1) * 88, y: 6 + r(2) * 56 };
 }
 
-function christmasPanel(opened, state, persist) {
+function christmasPanel(opened, state, persist, eve) {
   const count = [...opened].filter((n) => n < 24).length;
   const sky = h('div', { class: `sky${state.star ? ' is-gathered is-born' : ''}`, 'aria-hidden': 'true' });
   for (let i = 0; i < 46; i++) {
@@ -259,7 +263,7 @@ function christmasPanel(opened, state, persist) {
     CHRISTMAS.letter.map((p) => h('p', {}, p)),
     h('p', { class: 'xmas-sign' }, CHRISTMAS.sign),
     h('blockquote', { class: 'window-quote' }, h('p', {}, `„${CHRISTMAS.quote.text}“`), h('cite', {}, `— ${CHRISTMAS.quote.author}`)),
-    h('p', { class: 'xmas-next' }, 'Und heute Nacht beginnt etwas Neues: die erste Rauhnacht. Dein Ritual der dreizehn Wünsche wartet gleich hier unten.'));
+    eve && h('p', { class: 'xmas-next' }, 'Und heute Nacht beginnt etwas Neues: die erste Rauhnacht. Dein Ritual der dreizehn Wünsche wartet gleich hier unten.'));
   letter.hidden = !state.star;
 
   const missing = 23 - count;
@@ -332,14 +336,27 @@ export function renderRauh() {
       return box.replaceChildren(head, h('p', { class: 'rauh-text' },
         'Die Rauhnächte sind vorüber. Ab dem nächsten Heiligabend kannst du hier wieder deine dreizehn Wünsche aussäen.'));
     }
+    // Entwurf sichern: Die App kann jederzeit geschlossen oder nach einem Update neu geladen werden
+    const draftKey = `${key}-entwurf`;
+    const draft = load(draftKey, []);
     const inputs = Array.from({ length: 13 }, (_, i) =>
-      h('label', { class: 'wish-field' }, h('span', {}, i + 1),
-        h('input', { type: 'text', maxlength: '160', autocomplete: 'off', placeholder: i === 0 ? 'z. B. Ich gehe leicht und gesund durchs Jahr' : 'Dein Wunsch …' })));
+      h('label', { class: 'wish-field' }, h('span', { 'aria-hidden': 'true' }, i + 1),
+        h('input', { type: 'text', maxlength: '160', autocomplete: 'off', enterkeyhint: i < 12 ? 'next' : 'done', 'aria-label': `Wunsch ${i + 1}`,
+          placeholder: i === 0 ? 'z. B. Ich gehe leicht und gesund durchs Jahr' : 'Dein Wunsch …' })));
     const fields = inputs.map((l) => l.querySelector('input'));
+    fields.forEach((f, i) => {
+      f.value = typeof draft[i] === 'string' ? draft[i] : '';
+      f.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter') return;
+        e.preventDefault();
+        if (i < 12) fields[i + 1].focus(); else f.blur();
+      });
+    });
     const seal = h('button', { class: 'wish-btn', type: 'button', disabled: true, onclick: () => {
       state.wishes = fields.map((f) => f.value.trim());
       state.burned = [];
       save(key, state);
+      try { localStorage.removeItem(draftKey); } catch { /* egal */ }
       if (!calm()) box.classList.add('is-sealing');
       setTimeout(() => { box.classList.remove('is-sealing'); rerender(); }, calm() ? 0 : 900);
     } }, 'Wünsche versiegeln');
@@ -349,7 +366,8 @@ export function renderRauh() {
       seal.disabled = missing > 0;
       left.textContent = missing ? `Noch ${missing} ${missing === 1 ? 'Wunsch' : 'Wünsche'}` : 'Bereit zum Versiegeln ✦';
     };
-    for (const f of fields) f.addEventListener('input', update);
+    for (const f of fields) f.addEventListener('input', () => { update(); save(draftKey, fields.map((x) => x.value)); });
+    update();
     return box.replaceChildren(head,
       h('p', { class: 'rauh-text' }, RAUHNAECHTE.intro),
       h('p', { class: 'rauh-text rauh-soft' }, 'Formuliere jeden Wunsch so, als wäre er schon erfüllt. Deine Wünsche bleiben nur auf diesem Handy – und nach dem Versiegeln liest sie niemand mehr, auch du nicht.'),
