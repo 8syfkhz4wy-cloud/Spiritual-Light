@@ -1074,8 +1074,10 @@ function start() {
   renderedDay = dayKey();
   renderHeader();
   renderBirthday();
-  renderAdvent();
-  renderRauh();
+  // Advent und Rauhnächte abgesichert: Ein Fehler dort darf nie die übrige Startseite verhindern
+  for (const render of [renderAdvent, renderRauh]) {
+    try { render(); } catch (err) { console.error(err); }
+  }
   renderQuote();
   renderTip();
   renderDish();
