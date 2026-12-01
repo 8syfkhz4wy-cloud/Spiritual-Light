@@ -60,6 +60,7 @@ Die Adresse in Chrome auf dem Android-Handy öffnen → Menü (⋮) → **„App
 - **News-Quellen und Suchbegriffe:** oben in `scripts/update-content.mjs`.
 - **Name und Ort:** `NAME` und `PLACE` oben in `site/app.js`.
 - **Farben:** die Variablen am Anfang von `site/styles.css`.
+- **Lange Titel:** Bücher-, News- und Startseiten-Titel werden nach drei Zeilen mit „…“ gekürzt (`-webkit-line-clamp` in `site/styles.css`).
 
 ## Lokal ausprobieren
 
