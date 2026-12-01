@@ -315,7 +315,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 .advent-hint { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 4px 8px 2px; }
 .window { border-top: 1px dashed rgba(207, 154, 128, 0.5); padding-top: 16px; animation: rise 0.45s ease both; }
 .window-head { display: flex; gap: 14px; align-items: center; }
-.window-day { font-family: var(--serif); font-size: 2.6rem; font-weight: 600; line-height: 1; color: var(--clay); min-width: 1.3em; text-align: center; }
+.window-day { font-family: var(--serif); font-size: 2.6rem; font-weight: 600; line-height: 1; color: var(--clay); min-width: 1.3em; text-align: center; font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; }
 .window-head .tag { margin-left: 0; }
 .window-head h3 { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.15; color: var(--forest); margin-top: 5px; }
 .window-text { margin-top: 12px; line-height: 1.62; }

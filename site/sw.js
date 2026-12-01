@@ -1,5 +1,5 @@
 // Service Worker: macht die App installierbar und offline nutzbar.
-const CACHE = 'spiritual-light-v23';
+const CACHE = 'spiritual-light-v24';
 const SHELL = [
   './',
   'index.html',
