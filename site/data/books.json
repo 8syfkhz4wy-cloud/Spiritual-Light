@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-03T02:24:13.993Z",
+ "updated": "2026-12-03T21:10:48.502Z",
  "books": [
+  {
+   "title": "Der geheime Erfolgs-Code der Schicksalskarten – Der Codex",
+   "subtitle": "Aktiviere deine authentische Millionärsenergie – und ziehe Erfolg mit Leichtigkeit in dein Business",
+   "author": "René Rink",
+   "publisher": "MATRADA",
+   "year": "2026",
+   "isbn": "9783690209007",
+   "price": "22,90 €",
+   "link": "https://d-nb.info/1426971893",
+   "cover": "covers/9783690209007.jpg"
+  },
   {
    "title": "12 Tarot-Legemuster für die magischen Rauhnächte",
    "subtitle": "",
@@ -42,7 +53,8 @@
    "year": "2026",
    "isbn": "9783967383393",
    "price": "19,99 €",
-   "link": "https://d-nb.info/1425852300"
+   "link": "https://d-nb.info/1425852300",
+   "cover": "covers/9783967383393.jpg"
   },
   {
    "title": "EIOLO und INARDA INFORMATIONEN III Fragen & Antworten",
@@ -314,17 +326,6 @@
    "isbn": "9798172474507",
    "price": "",
    "link": "https://d-nb.info/1421929147"
-  },
-  {
-   "title": "Sei ehrlich zu dir selbst – 100 Fragen, die mehr über dich verraten, als du denkst",
-   "subtitle": "Dein Selbstreflexions-Journal zum Nachdenken, Innehalten und Neuentdecken",
-   "author": "Leonie Ashwood",
-   "publisher": "Papierfresserchens MTM-Verlag",
-   "year": "2026",
-   "isbn": "9783960749226",
-   "price": "14,90 €",
-   "link": "https://d-nb.info/1421466767",
-   "cover": "covers/9783960749226.jpg"
   }
  ]
 }
