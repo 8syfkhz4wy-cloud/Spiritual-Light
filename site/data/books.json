@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:58:40.473Z",
+ "updated": "2026-12-07T02:52:53.372Z",
  "books": [
   {
    "title": "Der geheime Erfolgs-Code der Schicksalskarten – Der Codex",
@@ -282,7 +282,8 @@
    "year": "2026",
    "isbn": "9783933246837",
    "price": "16,99 €",
-   "link": "https://d-nb.info/1423173546"
+   "link": "https://d-nb.info/1423173546",
+   "cover": "covers/9783933246837.jpg"
   },
   {
    "title": "Göttliche Offenbarungen VI",
