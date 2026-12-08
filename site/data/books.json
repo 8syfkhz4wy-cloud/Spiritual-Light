@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T07:16:32.423Z",
+ "updated": "2026-12-08T14:29:58.626Z",
  "books": [
+  {
+   "title": "Tarotkarten-Set, 80 Karten mit Begleitbuch",
+   "subtitle": "Pocket Edition",
+   "author": "Jutta Stöger, Angela Battlogg",
+   "publisher": "The Deep Sense Oracle e.U.",
+   "year": "2026",
+   "isbn": "9783950594676",
+   "price": "37,58 €",
+   "link": "https://d-nb.info/1427433992",
+   "cover": "covers/9783950594676.jpg"
+  },
   {
    "title": "Der geheime Erfolgs-Code der Schicksalskarten – Der Codex",
    "subtitle": "Aktiviere deine authentische Millionärsenergie – und ziehe Erfolg mit Leichtigkeit in dein Business",
@@ -316,16 +327,6 @@
    "isbn": "9798174476486",
    "price": "",
    "link": "https://d-nb.info/1421930900"
-  },
-  {
-   "title": "Tierseelen im Horoskop - dein Pferd im Spiegel der Sterne",
-   "subtitle": "Persönlichkeit und Beziehung besser verstehen",
-   "author": "Daniela von Melle",
-   "publisher": "ZenStern Verlag",
-   "year": "2026",
-   "isbn": "9798172474507",
-   "price": "",
-   "link": "https://d-nb.info/1421929147"
   }
  ]
 }
