@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-10T09:57:17.585Z",
+ "updated": "2026-12-10T18:18:07.783Z",
  "books": [
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 12: 1972 & Undatiert",
+   "subtitle": "17 Vorträge von 1972 sowie 11 undatierte Archivvorträge",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973872",
+   "price": "22,99 €",
+   "link": "https://d-nb.info/1427683239",
+   "cover": "covers/9783696973872.jpg"
+  },
+  {
+   "title": "Chakren verstehen für Anfänger – Das große Chakren Buch",
+   "subtitle": "Das eigene Chakra nutzen um die Selbstheilung zu aktivieren, spirituelles Wachstum zu fördern sowie Selbstliebe zu steigern",
+   "author": "Matthias Kupka",
+   "publisher": "Lucid Page Media",
+   "year": "2026",
+   "isbn": "9783697199301",
+   "price": "17,99 €",
+   "link": "https://d-nb.info/1427683042",
+   "cover": "covers/9783697199301.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 6: 1967",
+   "subtitle": "49 chronologische Vorträge des Jahres 1967 – Unendliche Zustände & Vorstellungskraft",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973940",
+   "price": "34,99 €",
+   "link": "https://d-nb.info/1427682852",
+   "cover": "covers/9783696973940.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 11: 1970–1971",
+   "subtitle": "45 chronologische Vorträge der Jahre 1970 und 1971",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973988",
+   "price": "32,99 €",
+   "link": "https://d-nb.info/1427682798",
+   "cover": "covers/9783696973988.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 9: 1969 (Teil I)",
+   "subtitle": "41 chronologische Vorträge von Januar bis Mai 1969",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973964",
+   "price": "30,99 €",
+   "link": "https://d-nb.info/1427682577",
+   "cover": "covers/9783696973964.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 5: 1966",
+   "subtitle": "34 chronologische Vorträge des Jahres 1966 – Bewusstsein, Vision und die Verheißung",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973933",
+   "price": "26,99 €",
+   "link": "https://d-nb.info/1427682259",
+   "cover": "covers/9783696973933.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 1: 1948–1960",
+   "subtitle": "Die frühen Vorträge: Kursvorlesungen (Die fünf Lektionen), Radiovorträge & Vorträge (1948–1960)",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973889",
+   "price": "25,99 €",
+   "link": "https://d-nb.info/1427682240",
+   "cover": "covers/9783696973889.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 10: 1969 (Teil II)",
+   "subtitle": "38 chronologische Vorträge von Juni bis Dezember 1969",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973971",
+   "price": "30,99 €",
+   "link": "https://d-nb.info/1427682127",
+   "cover": "covers/9783696973971.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 7: 1968 (Teil I)",
+   "subtitle": "41 chronologische Vorträge von Januar bis Mai 1968",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973957",
+   "price": "29,99 €",
+   "link": "https://d-nb.info/1427682054",
+   "cover": "covers/9783696973957.jpg"
+  },
+  {
+   "title": "Neville Goddard - Die komplette Sammlung",
+   "subtitle": "Das Nachschlagewerk von Neville Goddard mit allen Büchern, Radiovorträgen und Lektionen",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696974916",
+   "price": "29,99 €",
+   "link": "https://d-nb.info/1427681759",
+   "cover": "covers/9783696974916.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 3: 1964",
+   "subtitle": "48 chronologische Vorträge des Jahres 1964",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973919",
+   "price": "36,99 €",
+   "link": "https://d-nb.info/1427681201",
+   "cover": "covers/9783696973919.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 4: 1965",
+   "subtitle": "57 chronologische Vorträge des Jahres 1965 – Vorstellungskraft, Heilige Schrift und das Gesetz der Annahme",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696974138",
+   "price": "39,99 €",
+   "link": "https://d-nb.info/1427680620",
+   "cover": "covers/9783696974138.jpg"
+  },
+  {
+   "title": "Neville Goddard – Die komplette Vortragssammlung, Band 2: 1963",
+   "subtitle": "47 chronologische Vorträge des Jahres 1963",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696973896",
+   "price": "32,99 €",
+   "link": "https://d-nb.info/1427680469",
+   "cover": "covers/9783696973896.jpg"
+  },
   {
    "title": "Tarotkarten-Set, 80 Karten mit Begleitbuch",
    "subtitle": "Pocket Edition",
@@ -185,148 +328,6 @@
    "price": "29,08 €",
    "link": "https://d-nb.info/1423883446",
    "cover": "covers/9783903660786.jpg"
-  },
-  {
-   "title": "Die Geistige Welt hilft uns",
-   "subtitle": "Rituale mit Engeln und Geistführern",
-   "author": "Pascal Voggenhuber",
-   "publisher": "Giger Verlag",
-   "year": "2026",
-   "isbn": "9783039331239",
-   "price": "19,90 €",
-   "link": "https://d-nb.info/1423767039",
-   "cover": "covers/9783039331239.jpg"
-  },
-  {
-   "title": "Leben in zwei Welten",
-   "subtitle": "Ich bin jung und hellsichtig",
-   "author": "Pascal Voggenhuber",
-   "publisher": "Giger Verlag",
-   "year": "2026",
-   "isbn": "9783039331215",
-   "price": "19,90 €",
-   "link": "https://d-nb.info/1423764862",
-   "cover": "covers/9783039331215.jpg"
-  },
-  {
-   "title": "Ritual – RAUHNÄCHTE",
-   "subtitle": "",
-   "author": "Annemarie Keizers, Michael Fuchs",
-   "publisher": "Windpferd",
-   "year": "2026",
-   "isbn": "9783864104916",
-   "price": "24,00 €",
-   "link": "https://d-nb.info/1423664787",
-   "cover": "covers/9783864104916.jpg"
-  },
-  {
-   "title": "Ritual – FEELHOME",
-   "subtitle": "",
-   "author": "Annemarie Keizers, Michael Fuchs",
-   "publisher": "Windpferd",
-   "year": "2026",
-   "isbn": "9783864104862",
-   "price": "24,00 €",
-   "link": "https://d-nb.info/1423664701",
-   "cover": "covers/9783864104862.jpg"
-  },
-  {
-   "title": "12 Sperrnächte, 12 Raunächte – mein Weg ins neue Jahr",
-   "subtitle": "Mein Journal für Rückblick, Vision und Wandel",
-   "author": "Anna Vom Sternengrund",
-   "publisher": "Verlag Brockenmystik",
-   "year": "2026",
-   "isbn": "9783933246844",
-   "price": "16,99 €",
-   "link": "https://d-nb.info/1423664515",
-   "cover": "covers/9783933246844.jpg"
-  },
-  {
-   "title": "Partnerschafts-Numerologie",
-   "subtitle": "Lebenszahl + Liebe =?",
-   "author": "Christa Reinisch",
-   "publisher": "ONDALY",
-   "year": "2026",
-   "isbn": "9783903660250",
-   "price": "27,24 €",
-   "link": "https://d-nb.info/1423663861",
-   "cover": "covers/9783903660250.jpg"
-  },
-  {
-   "title": "Ritual – SCHLAF",
-   "subtitle": "",
-   "author": "Annemarie Keizers, Michael Fuchs",
-   "publisher": "Windpferd",
-   "year": "2026",
-   "isbn": "9783864104855",
-   "price": "24,00 €",
-   "link": "https://d-nb.info/1423663667",
-   "cover": "covers/9783864104855.jpg"
-  },
-  {
-   "title": "DEINE ZEIT",
-   "subtitle": "Was Gott dich fragt, wenn sie verstrichen ist",
-   "author": "",
-   "publisher": "Valeri Schick",
-   "year": "2026",
-   "isbn": "9783912696028",
-   "price": "15,95 €",
-   "link": "https://d-nb.info/1423517946",
-   "cover": "covers/9783912696028.jpg"
-  },
-  {
-   "title": "Der Jahreskreis der Hexen",
-   "subtitle": "Magie, Rituale und Hexenfeste",
-   "author": "Vivida, Federica Federica Vanini",
-   "publisher": "Edizioni White Star SrL",
-   "year": "2026",
-   "isbn": "9788863128604",
-   "price": "20,00 €",
-   "link": "https://d-nb.info/1423266536",
-   "cover": "covers/9788863128604.jpg"
-  },
-  {
-   "title": "Heilige Nächte – die Sperrnächte und Raunächte 2026/2027",
-   "subtitle": "Dein astrologischer Begleiter ins neue Jahr - mit Meditationen, Affirmationen und Reflexionsfragen",
-   "author": "Anna vom Sternengrund",
-   "publisher": "Verlag Brockenmystik",
-   "year": "2026",
-   "isbn": "9783933246837",
-   "price": "16,99 €",
-   "link": "https://d-nb.info/1423173546",
-   "cover": "covers/9783933246837.jpg"
-  },
-  {
-   "title": "Göttliche Offenbarungen VI",
-   "subtitle": "für die heutige Zeit 2024 - 2026",
-   "author": "Hans Dienstknecht",
-   "publisher": "Månsken Verlag",
-   "year": "2026",
-   "isbn": "9783949711138",
-   "price": "10,00 €",
-   "link": "https://d-nb.info/1422918998",
-   "cover": "covers/9783949711138.jpg"
-  },
-  {
-   "title": "Atempause",
-   "subtitle": "",
-   "author": "Eddi Hüneke",
-   "publisher": "Büro Loesenbeck",
-   "year": "2026",
-   "isbn": "9783000890789",
-   "price": "39,00 €",
-   "link": "https://d-nb.info/1422089487",
-   "cover": "covers/9783000890789.jpg"
-  },
-  {
-   "title": "Tierseelen im Horoskop",
-   "subtitle": "Dein Hund im Spiegel der Sterne – Persönlichkeit und Beziehung neu verstehen",
-   "author": "Daniela von Melle",
-   "publisher": "ZenStern Verlag",
-   "year": "2026",
-   "isbn": "9798174476486",
-   "price": "",
-   "link": "https://d-nb.info/1421930900"
   }
  ]
 }
