@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T19:39:42.264Z",
+ "updated": "2026-12-12T11:29:31.432Z",
  "books": [
+  {
+   "title": "Traumbuch",
+   "subtitle": "Träume als Wegweiser - Wie gestalte ich meine Träume",
+   "author": "Lhimar, chiara schnekenburger",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696976248",
+   "price": "17,99 €",
+   "link": "https://d-nb.info/1427821380",
+   "cover": "covers/9783696976248.jpg"
+  },
+  {
+   "title": "HeilSein im Klang der Stille",
+   "subtitle": "Höre den Klang in dir. Fühle deine Lebendigkeit. Sei ganz.",
+   "author": "Werner Öhlinger",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696971649",
+   "price": "23,99 €",
+   "link": "https://d-nb.info/1427821259",
+   "cover": "covers/9783696971649.jpg"
+  },
   {
    "title": "Neville Goddard – Die komplette Vortragssammlung, Band 12: 1972 & Undatiert",
    "subtitle": "17 Vorträge von 1972 sowie 11 undatierte Archivvorträge",
@@ -306,28 +328,6 @@
    "price": "10,00 €",
    "link": "https://d-nb.info/1423961854",
    "cover": "covers/9783947232277.png"
-  },
-  {
-   "title": "108 - Das Buch der Erkenntnis",
-   "subtitle": "Ein Wörterbuch des Universums",
-   "author": "",
-   "publisher": "Neue Galaxie Verlag",
-   "year": "2026",
-   "isbn": "9783913209050",
-   "price": "22,00 €",
-   "link": "https://d-nb.info/1423887603",
-   "cover": "covers/9783913209050.png"
-  },
-  {
-   "title": "Numerologie-Guide 1",
-   "subtitle": "für die Schlüsselthemen",
-   "author": "Christa Reinisch",
-   "publisher": "ONDALY",
-   "year": "2026",
-   "isbn": "9783903660786",
-   "price": "29,08 €",
-   "link": "https://d-nb.info/1423883446",
-   "cover": "covers/9783903660786.jpg"
   }
  ]
 }
