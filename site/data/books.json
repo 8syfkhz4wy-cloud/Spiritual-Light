@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T09:17:06.416Z",
+ "updated": "2026-12-13T17:49:59.399Z",
  "books": [
+  {
+   "title": "Hinduismus verstehen",
+   "subtitle": "Glaube, Philosophie und spirituelle Praxis",
+   "author": "Swami Sivananda",
+   "publisher": "Yoga Vidya",
+   "year": "2026",
+   "isbn": "9783943376999",
+   "price": "18,90 €",
+   "link": "https://d-nb.info/1427862699",
+   "cover": "covers/9783943376999.jpg"
+  },
   {
    "title": "Traumbuch",
    "subtitle": "Träume als Wegweiser - Wie gestalte ich meine Träume",
@@ -317,17 +328,6 @@
    "price": "22,90 €",
    "link": "https://d-nb.info/1424249910",
    "cover": "covers/9783039331451.jpg"
-  },
-  {
-   "title": "Opalia Seelenprofiling - Die Lichtkarten",
-   "subtitle": "Ordnungssysteme neu entdecken",
-   "author": "Sabine Guhr-Biermann",
-   "publisher": "Libellen-Verlag",
-   "year": "2026",
-   "isbn": "9783947232277",
-   "price": "10,00 €",
-   "link": "https://d-nb.info/1423961854",
-   "cover": "covers/9783947232277.png"
   }
  ]
 }
