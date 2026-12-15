@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:41:56.038Z",
+ "updated": "2026-12-15T23:12:29.441Z",
  "germany": [
   {
    "title": "Leben wir in einer Simulation? Die Matrix zwischen Wissenschaft und Spiritualität",
@@ -100,13 +100,6 @@
    "summary": "„Etwas Warmes braucht der Mensch!“, sagt man. Doch Möhren, Äpfel und Salat? Das wärmt doch nicht und satt wird man davon wohl kaum. Erfriert man also mit Rohkost im Winter?"
   },
   {
-   "title": "Wenn die Stimmung schwankt: Wie Ayurveda durch die Wechseljahre trägt",
-   "link": "https://www.yoga-aktuell.de/gesundheit-und-ayurveda/ayurveda/stimmungsschwankungen-wechseljahre-ayurveda/",
-   "source": "Yoga Aktuell",
-   "date": "2026-12-08T16:25:36.000Z",
-   "summary": "Was haben Schlaf, Verdauung und innere Unruhe miteinander zu tun?"
-  },
-  {
    "title": "Vergebung: Muss man wirklich jedem vergeben?",
    "link": "https://www.sein.de/vergebung-muss-man-wirklich-jedem-vergeben/",
    "source": "SEIN",
@@ -114,18 +107,25 @@
    "summary": "Was bedeutet Vergebung wirklich? Ist es tatsächlich notwendig, jedem und allem zu vergeben, um innerlich frei zu werden? Aus Sicht des erwachten Bewusstseins zeigt sich eine …"
   },
   {
-   "title": "Weihnachten: Von Feuer, Kräutern und Symbolen",
-   "link": "https://www.yoga-aktuell.de/allgemein/weihnachten-von-feuer-kraeutern-und-symbolen-2/",
-   "source": "Yoga Aktuell",
-   "date": "2026-12-07T13:39:32.000Z",
-   "summary": "Eine Reise zu den alten Wurzeln weihnachtlicher Traditionen und Bräuche. Weihnachten gilt heute als das zentrale christliche Fest, das die Geburt Jesu Christi feiert. Mit …"
+   "title": "Warum wir einen Bewusstseinssprung brauchen",
+   "link": "https://www.sein.de/warum-wir-einen-bewusstseinssprung-brauchen/",
+   "source": "SEIN",
+   "date": "2026-12-01T20:38:44.000Z",
+   "summary": "Jeder Mensch ist mehr oder weniger im menschlichen Bewusstsein. Tatsächlich hat sich im Laufe der Zeit herausgestellt, dass das menschliche Bewusstsein eine Art Krankheit sein …"
   },
   {
-   "title": "Yoga und die Weihnachtszeit",
-   "link": "https://www.yoga-aktuell.de/allgemein/yoga-und-die-weihnachtszeit-2/",
-   "source": "Yoga Aktuell",
-   "date": "2026-12-07T12:54:54.000Z",
-   "summary": "Das Erwachen des Christusbewusstseins – Gedanken zur Wintersonnenwende, zur Geburt Jesu und zum Christentum aus yogischer Sicht. Der Dezember ist der dunkelste Monat im Jahr – und …"
+   "title": "Nicht du selbst zu sein, kostet dich Lebensenergie. Über „Fawning“.",
+   "link": "https://www.sein.de/nicht-du-selbst-zu-sein-kostet-dich-lebensenergie-ueber-fawning/",
+   "source": "SEIN",
+   "date": "2026-11-29T16:59:23.000Z",
+   "summary": "Sagst du öfters Ja, obwohl dein Körper eigentlich ein Nein fühlt? Fühlst du dich oft verantwortlich für andere und gehst dabei über deine eigenen Grenzen? Dann kann es sein, dass …"
+  },
+  {
+   "title": "Wie oben, so unten – astrologisch betrachtet. Horoskop für Dezember 2026 und Januar 2027",
+   "link": "https://www.sein.de/wie-oben-so-unten-astrologisch-betrachtet-horoskop-fuer-dezember-2026-und-januar-2027/",
+   "source": "SEIN",
+   "date": "2026-11-28T20:19:35.000Z",
+   "summary": "Die aktuellen Konstellationen der Planeten am Himmel sind Symbol für das Zusammenspiel unterschiedlicher universeller Energien und Spiegel für das, was sich auf der Erde abspielt."
   }
  ],
  "jena": [
@@ -175,6 +175,13 @@
    "title": "Achtsam Campen: Wie buddhistische Mönche einen Thüringer Zeltplatz verwandelt haben",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFMwb0xYeGZHa2hIa0Y3TmxiRlNkT1BtY2x1MVAtSkVwd21wQmNMVFhkUkZoV1pLSTZ2Ti1TWFVCVF9mYUFMcENzQS1QZUlMRC1UaHBGUER0dnNfdWdTMGMxX3ZubGp6ZkR0ZGhybmtlQjN1RHJ3bG5VZWdYcUQzaE85bGxzTWN2dVRlN1RHMjQtakJsVk9WTUlEajcwN3EwaEY2ZFNqd1VjOWNOQ2YxUUZUYkxGMVFfdVJXS21LR2p4UzVPT2c?oc=5",
    "source": "MDR.de",
+   "date": "2026-09-21T07:00:00.000Z",
+   "summary": ""
+  },
+  {
+   "title": "MDR THÜRINGEN JOURNAL - Ziegenrück: Camping meets Buddhismus - hier anschauen",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNUMtb1BnZGFiY2lqcDdqSUl3aVJqTXBKLTB5bFpBRHpJWWpYTE1URlJaYVhuN1JEM3ZFU0pfWlE4NFpxRlJlcFhGemVhS0hVb0ZveC1ENV9ndXhQZWtDVkdKdlJUWHZTLVJBSEpFMGtwVlY5ZENFZXMxa1QzaGJWQlFJSFFlbDlNR0RoZGthRHJpb2RzaG5ZUU83MHc5YWJuYnlqMFp4elpVTVhsOE1OWmVlaEtPU1huYURqQXRBMjZwdk8wbXNqUW00VlpFNlhYNksyR2JfZ1hOdjFLNGVTQnpJVk1MYWcxMFZxeEY1UVN3ampLRnJ1V0t5R2R6Q1AzUFE1R0hZS2xGMUZnbVE?oc=5",
+   "source": "ARD Mediathek",
    "date": "2026-09-21T07:00:00.000Z",
    "summary": ""
   },
