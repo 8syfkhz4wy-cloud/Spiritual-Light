@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T09:16:23.699Z",
+ "updated": "2026-12-19T23:59:42.265Z",
  "books": [
+  {
+   "title": "Neville Goddard – Das Audio-Archiv, Band 1: 1962–1970",
+   "subtitle": "29 wiederentdeckte Original-Tonaufnahmen aus den Jahren 1962 bis 1970 – Ungekürzte Ausgabe",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696995485",
+   "price": "24,99 €",
+   "link": "https://d-nb.info/1428338586",
+   "cover": "covers/9783696995485.jpg"
+  },
+  {
+   "title": "Neville Goddard – Das Audio-Archiv, Band 2: 1971–1972",
+   "subtitle": "40 wiederentdeckte Original-Tonaufnahmen aus den Jahren 1971 und 1972 – Die späten Meistervorträge",
+   "author": "Neville Goddard, Fabio Mantegna",
+   "publisher": "tolino media",
+   "year": "2026",
+   "isbn": "9783696995492",
+   "price": "27,99 €",
+   "link": "https://d-nb.info/1428337954",
+   "cover": "covers/9783696995492.jpg"
+  },
   {
    "title": "Per Urknall zur Erkenntnis",
    "subtitle": "",
@@ -307,27 +329,6 @@
    "price": "15,90 €",
    "link": "https://d-nb.info/1424768136",
    "cover": "covers/9783694387022.jpg"
-  },
-  {
-   "title": "Das unsichtbare fühlen",
-   "subtitle": "deine mediale Reise mit Sitting in the power",
-   "author": "Ben Ballenberger",
-   "publisher": "Mediumism - Ben Ballenberger c/o Autorenglück #71906",
-   "year": "2026",
-   "isbn": "9798181918283",
-   "price": "",
-   "link": "https://d-nb.info/1424578817"
-  },
-  {
-   "title": "Quantensuppe",
-   "subtitle": "Bewusstseinsveränderung aus der Transformationsküche: Rezepte für ein glückliches, gehaltvolles und genussreiches Vollwert-Leben",
-   "author": "Martina Klimpel",
-   "publisher": "BUCH – Bewusstsein und Chance Heute",
-   "year": "2026",
-   "isbn": "9783963329272",
-   "price": "22,95 €",
-   "link": "https://d-nb.info/1424255295",
-   "cover": "covers/9783963329272.jpg"
   }
  ]
 }
