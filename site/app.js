@@ -1,5 +1,6 @@
 import { QUOTES, TIPS, DISHES, BIRTHDAY } from './content.js';
 import { renderAdvent, renderRauh, seasonLabel } from './advent.js';
+import { renderNewYear } from './newyear.js';
 
 const NAME = 'Annett';
 // Heimatort: gilt, solange kein Standort freigegeben ist
@@ -95,7 +96,7 @@ function renderHeader() {
   const hour = now.getHours();
   const hello = hour < 5 ? 'Gute Nacht' : hour < 11 ? 'Guten Morgen' : hour < 18 ? 'Schönen Tag' : 'Guten Abend';
   const date = now.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });
-  const season = seasonLabel(now); // Advent, Heiligabend, Weihnachten
+  const season = seasonLabel(now); // Advent, Weihnachten, Silvester, Neujahr
   $('#greeting').textContent = isBirthday(now) ? `Alles Liebe, ${NAME}` : `${season?.hello || hello}, ${NAME}`;
   $('#today-date').textContent = isBirthday(now) ? `${date} · Dein Geburtstag` : season ? `${date} · ${season.date}` : date;
 }
@@ -1074,8 +1075,8 @@ function start() {
   renderedDay = dayKey();
   renderHeader();
   renderBirthday();
-  // Advent und Rauhnächte abgesichert: Ein Fehler dort darf nie die übrige Startseite verhindern
-  for (const render of [renderAdvent, renderRauh]) {
+  // Silvester, Advent und Rauhnächte abgesichert: Ein Fehler dort darf nie die übrige Startseite verhindern
+  for (const render of [() => renderNewYear(refresh), renderAdvent, renderRauh]) {
     try { render(); } catch (err) { console.error(err); }
   }
   renderQuote();

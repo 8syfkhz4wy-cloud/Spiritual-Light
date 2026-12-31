@@ -219,6 +219,19 @@ export const BIRTHDAY = {
   },
 };
 
+// Silvester und Neujahr (siehe newyear.js): Countdown am 31. Dezember, Glückwunsch nur am 1. Januar.
+export const NEW_YEAR = {
+  eve: 'Das alte Jahr atmet aus. Du musst heute nichts mehr fertig machen. Was schön war, geht mit dir. Was schwer war, darf hierbleiben.',
+  eveSign: 'Wofür möchtest du diesem Jahr noch Danke sagen?',
+  wish: [
+    'Heraklit lehrte, dass niemand zweimal in denselben Fluss steigt. Das Wasser ist ein anderes, und du bist es auch. So trittst du heute in ein Jahr, das noch niemand kennt, als eine Frau, die es so noch nie gegeben hat.',
+    'Die Zeit macht um Mitternacht keinen Sprung. Neu wird das Jahr erst durch den Blick, mit dem du es ansiehst. Darum wünsche ich dir weniger ein Jahr ohne Wolken als ein Herz, das auch hinter ihnen das Licht weiß.',
+    'Mögest du Fragen haben, die dich lebendig halten, und Geduld, bis die Antworten reif sind. Mögest du gesund sein, geliebt und oft zum Lachen gebracht. Und möge dir immer wieder auffallen, dass das Leben nur an einem einzigen Ort stattfindet: hier, in diesem Augenblick.',
+  ],
+  quote: { text: 'Und nun wollen wir glauben an ein langes Jahr, das uns gegeben ist, neu, unberührt, voll nie gewesener Dinge.', author: 'Rainer Maria Rilke' },
+  question: 'Was darf in diesem Jahr durch dich zum ersten Mal geschehen?',
+};
+
 // Adventskalender: vom 1. bis 24. Dezember öffnet sich jeden Tag ein neues Fenster.
 // Verpasste Fenster lassen sich nachholen, künftige bleiben verschlossen.
 // icon = Bild hinter dem geöffneten Fenster (siehe ADVENT_ICONS in app.js).

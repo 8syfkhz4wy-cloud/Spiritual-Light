@@ -34,6 +34,10 @@ Ab Heiligabend begleitet die App die **zwölf Rauhnächte** (24. Dezember bis 4.
 
 Texte stehen unter `ADVENT`, `CHRISTMAS` und `RAUHNAECHTE` in `site/content.js`, die Logik in `site/advent.js`.
 
+## Silvester und Neujahr
+
+Am **31. Dezember** steht ganz oben auf der Startseite ein Countdown bis Mitternacht (nach der Uhr des Handys). Punkt Mitternacht wechselt die App von selbst: Den ganzen **1. Januar** gibt es ein stilles Feuerwerk und einen philosophischen Neujahrsglückwunsch, am 2. Januar ist er wieder weg. Das wiederholt sich jedes Jahr. Texte stehen unter `NEW_YEAR` in `site/content.js`, die Logik in `site/newyear.js`.
+
 ## Standort
 
 Beim ersten Öffnen fragt die App nach dem Standort. Wird er erlaubt, gelten Wetter und Biowetter für den Ort, an dem das Handy gerade ist (auf etwa 1 km gerundet; der Ortsname kommt von BigDataCloud). Ohne Freigabe gilt Jena. Die News-Rubrik „Jena & Thüringen“ bleibt immer regional. Die Freigabe lässt sich in den Handy-Einstellungen unter Apps bzw. Website-Einstellungen ändern.

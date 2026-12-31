@@ -60,6 +60,8 @@ export function seasonLabel(d = new Date()) {
   if (m === 11 && day === 24) return { date: 'Heiliger Abend', hello: 'Frohe Weihnacht' };
   if (m === 11 && day === 25) return { date: '1. Weihnachtstag', hello: 'Gesegnete Weihnachten' };
   if (m === 11 && day === 26) return { date: '2. Weihnachtstag', hello: 'Gesegnete Weihnachten' };
+  if (m === 11 && day === 31) return { date: 'Silvester', hello: null };
+  if (m === 0 && day === 1) return { date: 'Neujahr', hello: 'Frohes neues Jahr' };
   const { sunday } = adventInfo(d);
   if (sunday && m >= 10) return { date: `${sunday}. Advent`, hello: null };
   return null;

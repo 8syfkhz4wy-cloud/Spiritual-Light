@@ -252,6 +252,22 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
   100% { transform: translate3d(var(--sway), 110vh, 0) rotate(var(--spin)); opacity: 0.2; }
 }
 
+/* ---------- Silvester und Neujahr (Karte im Stil der Geburtstagskarte) ---------- */
+
+.ny-clock { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 4px 0 16px; }
+.ny-cell { padding: 12px 4px 10px; border-radius: 18px; background: var(--glass); border: 1px solid var(--line); }
+.ny-cell strong { display: block; font-size: 2.1rem; line-height: 1.1; font-weight: 700; color: var(--forest); font-variant-numeric: tabular-nums; }
+.ny-cell small { font-size: 0.78rem; color: var(--muted); }
+.ny-text + .ny-text { margin-top: 12px; }
+.ny-quote { margin: 20px 0 0; font-family: var(--serif); color: var(--forest); }
+.ny-quote p { font-size: 1.3rem; font-style: italic; line-height: 1.35; text-wrap: balance; }
+.ny-quote cite { display: block; margin-top: 6px; font-style: normal; color: var(--muted); }
+#newyear .wish-btn { margin-top: 18px; }
+.fireworks { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 20; }
+.fireworks div { position: absolute; }
+.fireworks i { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: currentColor; box-shadow: 0 0 6px currentColor; opacity: 0; animation: firework 1.7s ease-out forwards; }
+@keyframes firework { 0% { opacity: 1; transform: translate(0, 0); } 60% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) + 22px)) scale(0.4); } }
+
 /* ---------- Adventskalender ---------- */
 
 .advent-card[hidden], .rauh-card[hidden] { display: none; }
