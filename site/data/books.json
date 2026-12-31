@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T01:55:39.523Z",
+ "updated": "2026-12-31T11:00:16.409Z",
  "books": [
+  {
+   "title": "Heimatkundliche Sonderveröffentlichung des Landkreises Kronach",
+   "subtitle": "Band 4/2026, „Su soung mir dezu!“",
+   "author": "Kreisheimatpflege Landkreis Kronach, Landkreis Kronach / Landratsamt",
+   "publisher": "Landratsamt Kronach",
+   "year": "2026",
+   "isbn": "9783981776478",
+   "price": "17,00 €",
+   "link": "https://d-nb.info/1428643591",
+   "cover": "covers/9783981776478.jpg"
+  },
   {
    "title": "Mehr sehen ...",
    "subtitle": "",
@@ -319,16 +330,6 @@
    "price": "14,00 €",
    "link": "https://d-nb.info/1425271936",
    "cover": "covers/9783947232499.png"
-  },
-  {
-   "title": "Die Weihen der Energien von Lord Sananda ®",
-   "subtitle": "Engelenergie",
-   "author": "Angelica Saerbeck",
-   "publisher": "Angelica Katja Saerbeck",
-   "year": "2026",
-   "isbn": "9798363068607",
-   "price": "",
-   "link": "https://d-nb.info/1425262066"
   }
  ]
 }
