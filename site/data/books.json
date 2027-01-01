@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:00:16.409Z",
+ "updated": "2027-01-01T02:06:31.193Z",
  "books": [
   {
    "title": "Heimatkundliche Sonderveröffentlichung des Landkreises Kronach",
@@ -55,6 +55,17 @@
    "price": "11,95 €",
    "link": "https://d-nb.info/1428051635",
    "cover": "covers/9783692436739.jpg"
+  },
+  {
+   "title": "Zwischen Wurzeln und Sternen",
+   "subtitle": "Set aus 33 Orakelkarten und Begleitbuch",
+   "author": "Stefanie Baier, Yvonne Kamp",
+   "publisher": "Raven Herbs",
+   "year": "2027",
+   "isbn": "9783000891274",
+   "price": "74,00 €",
+   "link": "https://d-nb.info/1427863113",
+   "cover": "covers/9783000891274.jpg"
   },
   {
    "title": "Hinduismus verstehen",
@@ -132,6 +143,17 @@
    "price": "32,99 €",
    "link": "https://d-nb.info/1427682798",
    "cover": "covers/9783696973988.jpg"
+  },
+  {
+   "title": "Im Nichttun liegt die Kraft",
+   "subtitle": "Die Weisheit des Tao für ein neues Denken und Sein – Finde zurück zu deiner inneren Mitte und entdecke die Leichtigkeit des Lebens",
+   "author": "Wayne W. Dyer",
+   "publisher": "NXT LVL",
+   "year": "2027",
+   "isbn": "9783689362591",
+   "price": "20,00 €",
+   "link": "https://d-nb.info/1427682585",
+   "cover": "covers/9783689362591.jpg"
   },
   {
    "title": "Neville Goddard – Die komplette Vortragssammlung, Band 9: 1969 (Teil I)",
@@ -244,6 +266,17 @@
    "cover": "covers/9783950594676.jpg"
   },
   {
+   "title": "Kriminalfälle astrolgisch betrachtet",
+   "subtitle": "Nur der Kosmos war Zeuge",
+   "author": "Thomas Weyer-Eberling",
+   "publisher": "Chiron",
+   "year": "2027",
+   "isbn": "9783899973136",
+   "price": "19,95 €",
+   "link": "https://d-nb.info/1427179425",
+   "cover": "covers/9783899973136.jpg"
+  },
+  {
    "title": "Der geheime Erfolgs-Code der Schicksalskarten – Der Codex",
    "subtitle": "Aktiviere deine authentische Millionärsenergie – und ziehe Erfolg mit Leichtigkeit in dein Business",
    "author": "René Rink",
@@ -253,6 +286,17 @@
    "price": "22,90 €",
    "link": "https://d-nb.info/1426971893",
    "cover": "covers/9783690209007.jpg"
+  },
+  {
+   "title": "Im Zeichen des Tierkreises",
+   "subtitle": "Leben mit den Sternen",
+   "author": "Wolfgang Held",
+   "publisher": "Freies Geistesleben",
+   "year": "2027",
+   "isbn": "9783772533235",
+   "price": "14,00 €",
+   "link": "https://d-nb.info/1426689551",
+   "cover": "covers/9783772533235.jpg"
   },
   {
    "title": "12 Tarot-Legemuster für die magischen Rauhnächte",
@@ -286,50 +330,6 @@
    "price": "15,00 €",
    "link": "https://d-nb.info/1426048459",
    "cover": "covers/9783911109277.png"
-  },
-  {
-   "title": "Lenormand Königsklasse 2.0 – Menschen verstehen",
-   "subtitle": "Deutungen, Legesysteme und Praxiswissen für zwischenmenschliche Fragen",
-   "author": "Angelina Schulze",
-   "publisher": "Angelina Schulze Verlag",
-   "year": "2026",
-   "isbn": "9783967383393",
-   "price": "19,99 €",
-   "link": "https://d-nb.info/1425852300",
-   "cover": "covers/9783967383393.jpg"
-  },
-  {
-   "title": "EIOLO und INARDA INFORMATIONEN III Fragen & Antworten",
-   "subtitle": "Zwei Wesen vom Sternensystem der Plejaden im Gespräch mit Gerhard Praher und den Teilnehmern der Telegram-Gruppe EIOLO und INARDA",
-   "author": "Gerhard Praher",
-   "publisher": "Spica Verlag GmbH",
-   "year": "2026",
-   "isbn": "9783985033041",
-   "price": "29,90 €",
-   "link": "https://d-nb.info/1425550320",
-   "cover": "covers/9783985033041.jpg"
-  },
-  {
-   "title": "Voraussagen für 2027",
-   "subtitle": "",
-   "author": "Raymond A. Merriman, Cosima Linggi",
-   "publisher": "Astrodata",
-   "year": "2026",
-   "isbn": "9783906881195",
-   "price": "69,00 €",
-   "link": "https://d-nb.info/1425368913",
-   "cover": "covers/9783906881195.jpg"
-  },
-  {
-   "title": "Opalia Seelenprofiling - Das Lichtkarten-Set",
-   "subtitle": "Ordnungssysteme neu entdecken",
-   "author": "Sabine Guhr-Biermann",
-   "publisher": "Libellen-Verlag",
-   "year": "2026",
-   "isbn": "9783947232499",
-   "price": "14,00 €",
-   "link": "https://d-nb.info/1425271936",
-   "cover": "covers/9783947232499.png"
   }
  ]
 }

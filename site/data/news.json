@@ -1,12 +1,33 @@
 {
- "updated": "2026-12-31T11:00:16.409Z",
+ "updated": "2027-01-01T02:06:31.193Z",
  "germany": [
+  {
+   "title": "Energie-Prognose 2027 mit Lee Harris",
+   "link": "https://www.newslichter.de/2027/01/energie-prognose-2027-mit-lee-harris/?pk_campaign=feed&pk_kwd=energie-prognose-2027-mit-lee-harris",
+   "source": "newslichter",
+   "date": "2026-12-31T23:10:00.000Z",
+   "summary": "Am Neujahrstag wird uns Lee Harris die Themen vorstellen, die er und seine Geistführer, die Z’s, für das Jahr 2027 sehen, und wie wir diese angehen können. „Eine Prognose ist …"
+  },
+  {
+   "title": "8. Rauhnacht 31. Dezember/1. Januar",
+   "link": "https://www.newslichter.de/2026/12/8-rauhnacht-31-dezember1-januar/?pk_campaign=feed&pk_kwd=8-rauhnacht-31-dezember1-januar",
+   "source": "newslichter",
+   "date": "2026-12-31T19:40:00.000Z",
+   "summary": "1. Januar Neujahrstag Monat: August Thema: Geburt des neuen Jahres »Viel Glück und viel Segen auf all deinen Wegen. Wie das Neujahr beginnt, so wird das ganze Jahr.« Im Jahre 1582 …"
+  },
   {
    "title": "Der Flow-Zustand – wenn das Leben wieder fliesst",
    "link": "https://spirit-online.de/flow-zustand.html",
    "source": "Spirit Online",
-   "date": "2026-12-31T04:30:00.000Z",
+   "date": "2026-12-31T06:30:00.000Z",
    "summary": "Wann hast Du zuletzt die Zeit vergessen, weil Du ganz bei dem warst, was Du getan hast? Bruno Würtenberger versteht den Flow-Zustand als inneren Kompass. Er zeigt, wie Du …"
+  },
+  {
+   "title": "Liposuktion bei Lipödem: Wann der Eingriff infrage kommt und wie er abläuft",
+   "link": "https://spirit-online.de/liposuktion-bei-lipoedem.html",
+   "source": "Spirit Online",
+   "date": "2026-12-31T05:14:00.000Z",
+   "summary": "Wann kommt eine Liposuktion bei Lipödem infrage?"
   },
   {
    "title": "Segen für 2027: Gayatri chanten",
@@ -44,25 +65,11 @@
    "summary": "30. Dezember Festtag der heiligen Familie Monat: Juni Thema: Bereinigung Lasse los, schaue voll Zuversicht nach vorn. Erwarte das Beste. • Schauen Sie, was Sie im alten Jahr …"
   },
   {
-   "title": "Selma",
-   "link": "https://www.newslichter.de/2026/12/selma/?pk_campaign=feed&pk_kwd=selma",
-   "source": "newslichter",
-   "date": "2026-12-29T10:20:32.000Z",
-   "summary": "Es war ein sonniger Wintertag, das Gras leuchtete grün und Fabian und ich taten die letzten Handgriffe im frisch angelegten Walnußgarten auf Aditi. Selma war quietschfidel mit uns …"
-  },
-  {
    "title": "Weniger funktionieren, mehr leben. Selbstwahrnehmung ohne Leistungsdruck",
    "link": "https://spirit-online.de/selbstwahrnehmung-ohne-leistungsdruck.html",
    "source": "Spirit Online",
    "date": "2026-12-29T05:13:00.000Z",
    "summary": "Selbst die Pause bekommt manchmal eine Aufgabe. Thomas Linke und Stefania Loconsolo fragen, wie Selbstwahrnehmung ohne Leistungsdruck gelingt. Drei alltagsnahe Impulse laden dazu …"
-  },
-  {
-   "title": "Numerologische Vorschau 2027 – Magie der Meisterinnenzahl 11/2",
-   "link": "https://www.newslichter.de/2026/12/numerologische-vorschau-2027-magie-der-meisterinnenzahl-11-2/?pk_campaign=feed&pk_kwd=numerologische-vorschau-2027-magie-der-meisterinnenzahl-11-2",
-   "source": "newslichter",
-   "date": "2026-12-29T05:12:00.000Z",
-   "summary": "Ein Jahr der Intuition, des Erwachens, der Wahrheit, des Abschließens und der weiblichen Kraft des Empfangens. Das Jahr 2027 trägt eine ganz besondere numerologische Schwingung: 2 …"
   },
   {
    "title": "Spirituelle Erkenntnisse im Alltag leben",
@@ -77,13 +84,6 @@
    "source": "Spirit Online",
    "date": "2026-12-27T06:00:00.000Z",
    "summary": "Eine zweite Chance für den Guam-Eisvogel Silvester ohne Böller ist mehr als eine Frage des persönlichen Geschmacks. Ein Verzicht auf privates Feuerwerk schützt Wildtiere und …"
-  },
-  {
-   "title": "Schattenmenschen – Meine Begegnungen mit gesichtslosen Gestalten",
-   "link": "https://spirit-online.de/schattenmenschen.html",
-   "source": "Spirit Online",
-   "date": "2026-12-26T06:00:00.000Z",
-   "summary": "Ich sah sie mit offenen und geschlossenen Augen. Manche schienen sich ertappt zu fühlen, andere kamen immer näher. Was erlebten Menschen in anderen Teilen der Welt? …"
   },
   {
    "title": "Süß träumen und lauschen – die Raunächte",
@@ -130,6 +130,13 @@
  ],
  "jena": [
   {
+   "title": "Winterklausur in Kloster Seeon: CSU fordert automatischen Ausgleich der kalten Progression",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORnhXclNsY1doY1YyQ19NUzMwU2hOTnQ0UXh5MC1teThUeURfSWdwb2RwejBMbnV6YVFzR1VfTldod3Vacm1odmRIVkJGTUQ2ZHdPWmpKV0tEVU00YWFUSmtHaDk0WHZPU0JvRVFuV1R2UVlhaWNtUVpKRHBtaGRXQWdBQVRWOVZpdGxBUkNyOExLbDJnejd4RjBaSThnbFFUTkJqZ2tTR0pwLUZQVEI3bkV3ekFtdU9mSmIwemxVY3lRNExnOThaYlU1blNwaExDMVhwc2tFTmdLS0plbW5MN0o5R3EzalNqUmQyb3NxaUlZUi1mc1pfMjd5dzRhemM?oc=5",
+   "source": "inSüdthüringen",
+   "date": "2026-12-31T23:05:37.000Z",
+   "summary": ""
+  },
+  {
    "title": "Thüringer Wald: Waldlabor soll altes Kräuterwissen bewahren",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONmxMaHF3Wk1DaDFMeVo0S3BaejNtUXkxWDYyOFNLUUMxak1rb2JXTXptZUF6bnFOejhWRVh4SHpzLWIzX2lNc05PWkMxT1p1WnV5ZURDcjJ3QU1acmQ1VWdja0l1bUNHeFF0eDBFcllHWHoxZmVEelBjeG1oblNyTTlCTG40N05CSG95YXVBcGpJUW4xY1hkd0Y1MC1iRGZhUlhrQmZiVU9TLVpoMlZSOGtvVUZ2dVIzYmx1dVlKVGM4cm1zMllSRUdQR05fQW9aSHlUaEZ5N3I?oc=5",
    "source": "inSüdthüringen",
@@ -137,17 +144,17 @@
    "summary": ""
   },
   {
-   "title": "Neuer Kurs in Suhl: Männer wagen sich auf die Yogamatte",
+   "title": "Neuer Kurs in Suhl: Männer wagen sich auf die Yogamatte - inSüdthüringen",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDBZZkRWZzk5WkQ4ZnRFZ25nS0t2dkFSRU9uOTVWTjljRzZVNmlMbmxxNGd5V0RSUWt3THQtNmUwYWYyejNkRnFkWk13ZTNSSUlpbVFuRnVqMXRJWXJYWVcxYkFJcmh2RWIzblJ6cllBSTBrVUFfTk8xdnFPNGVKS1VvNXEtQTVSTmY3NmIyaVJLb3dQaVA2QjYyTnRLS1Z0eVY0dEg2WnlWZ1FXdXpTZE5Wb2I3TnZMRGtEMkRITlJDQmNWM1RZc3R3?oc=5",
    "source": "inSüdthüringen",
    "date": "2026-12-29T11:07:00.000Z",
    "summary": ""
   },
   {
-   "title": "Drehorte: Kleine Hexe von Kloster Veßra schafft es ins Ranking - inSüdthüringen",
+   "title": "Drehorte: Kleine Hexe von Kloster Veßra schafft es ins Ranking",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXdHSVdteTE0NTQ0YjN2YUt1eDZJemZqT2Q0dHNHUHo3U1NXMlhJdW5nVFM1emFmYmYyUVk0MHdQdEVzWUJ6U3NrM25Cd25JWVZuOXlPMURveVdoX1ZrNkhKdEc0N05GOHNYQ0xiamVBaC16NEdmUEE5UDVBYzFqamRaSmlWWno2cG9RUGFYSUtrZjBuempBQTJueUVXVkpYY1JHbnlKR2ttM3Y2RXc1Si0xNFVhRGJ2bGM3OHV6Q1NabXgzWnRZM3dGLWJaS2ctaFJBNjJVR2NlMjQ?oc=5",
    "source": "inSüdthüringen",
-   "date": "2026-12-16T15:58:21.000Z",
+   "date": "2026-12-16T08:00:00.000Z",
    "summary": ""
   },
   {
@@ -203,13 +210,6 @@
    "title": "Achtsam Campen: Wie buddhistische Mönche einen Thüringer Zeltplatz verwandelt haben",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFMwb0xYeGZHa2hIa0Y3TmxiRlNkT1BtY2x1MVAtSkVwd21wQmNMVFhkUkZoV1pLSTZ2Ti1TWFVCVF9mYUFMcENzQS1QZUlMRC1UaHBGUER0dnNfdWdTMGMxX3ZubGp6ZkR0ZGhybmtlQjN1RHJ3bG5VZWdYcUQzaE85bGxzTWN2dVRlN1RHMjQtakJsVk9WTUlEajcwN3EwaEY2ZFNqd1VjOWNOQ2YxUUZUYkxGMVFfdVJXS21LR2p4UzVPT2c?oc=5",
    "source": "MDR.de",
-   "date": "2026-09-21T07:00:00.000Z",
-   "summary": ""
-  },
-  {
-   "title": "MDR THÜRINGEN JOURNAL - Ziegenrück: Camping meets Buddhismus - hier anschauen",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNUMtb1BnZGFiY2lqcDdqSUl3aVJqTXBKLTB5bFpBRHpJWWpYTE1URlJaYVhuN1JEM3ZFU0pfWlE4NFpxRlJlcFhGemVhS0hVb0ZveC1ENV9ndXhQZWtDVkdKdlJUWHZTLVJBSEpFMGtwVlY5ZENFZXMxa1QzaGJWQlFJSFFlbDlNR0RoZGthRHJpb2RzaG5ZUU83MHc5YWJuYnlqMFp4elpVTVhsOE1OWmVlaEtPU1huYURqQXRBMjZwdk8wbXNqUW00VlpFNlhYNksyR2JfZ1hOdjFLNGVTQnpJVk1MYWcxMFZxeEY1UVN3ampLRnJ1V0t5R2R6Q1AzUFE1R0hZS2xGMUZnbVE?oc=5",
-   "source": "ARD Mediathek",
    "date": "2026-09-21T07:00:00.000Z",
    "summary": ""
   }
