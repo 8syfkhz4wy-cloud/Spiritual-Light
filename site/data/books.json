@@ -1,10 +1,21 @@
 {
- "updated": "2027-01-01T11:10:11.960Z",
+ "updated": "2027-01-02T02:12:14.871Z",
  "books": [
+  {
+   "title": "21 WEGE, DIE DICH IN EIN BESSERES LEBEN FÜHREN: Wie deiner Seele mit ENGELENERGIEN, Ritualen und Visualisierungen neue Flügel wachsen",
+   "subtitle": "(mit Gratis-Audios & Arbeitsvorlagen als Download)",
+   "author": "Ingrid Auer",
+   "publisher": "AMRA Verlag",
+   "year": "2027",
+   "isbn": "9783954477111",
+   "price": "25,99 €",
+   "link": "https://d-nb.info/1428649379",
+   "cover": "covers/9783954477111.jpg"
+  },
   {
    "title": "Heimatkundliche Sonderveröffentlichung des Landkreises Kronach",
    "subtitle": "Band 4/2026, „Su soung mir dezu!“",
-   "author": "Kreisheimatpflege Landkreis Kronach, Landkreis Kronach / Landratsamt",
+   "author": "Landkreis Kronach / Landratsamt, Kreisheimatpflege Landkreis Kronach",
    "publisher": "Landratsamt Kronach",
    "year": "2026",
    "isbn": "9783981776478",
@@ -319,17 +330,6 @@
    "price": "28,99 €",
    "link": "https://d-nb.info/1426170394",
    "cover": "covers/9783912786187.jpg"
-  },
-  {
-   "title": "Saraya",
-   "subtitle": "Die Prophetin der neuen Zeit",
-   "author": "Eveline Ehß",
-   "publisher": "Spirit Rainbow Verlag",
-   "year": "2026",
-   "isbn": "9783911109277",
-   "price": "15,00 €",
-   "link": "https://d-nb.info/1426048459",
-   "cover": "covers/9783911109277.png"
   }
  ]
 }
