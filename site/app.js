@@ -553,7 +553,7 @@ function buildBio({ w, air, place: loc = HOME }) {
     let text = nightMin >= 17
       ? 'Eine warme Nacht steht bevor. Abends gut durchlüften, leichte Decke, lauwarm duschen.'
       : restless
-        ? 'Unruhiges Wetter kann den Schlaf leichter machen. Ein festes Abendritual und ein Lavendeltee helfen beim Abschalten.'
+        ? 'Unruhiges Wetter kann den Schlaf stören. Ein festes Abendritual und ein Lavendeltee helfen beim Abschalten.'
         : warm
           ? 'Eine milde Nacht steht bevor. Abends gut durchlüften und eine leichtere Decke wählen.'
           : 'Gute Voraussetzungen für erholsamen Schlaf. Vor dem Zubettgehen kurz lüften.';
